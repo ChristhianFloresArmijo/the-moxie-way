@@ -1,0 +1,208 @@
+:root {
+  --color-primary: #7c3aed;
+  --color-secondary: #00b4d8;
+}
+.gradient-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6d28d9 0%, #00b4d8 100%);
+}
+.bg-grey-1 {
+  background: #fff !important;
+}
+.bg-grey-2 {
+  background: rgba(241, 243, 246, 0.85) !important;
+}
+.title-clinico {
+  font-family: 'Montserrat', 'Roboto', Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  font-size: 2.1rem;
+  letter-spacing: 0.5px;
+  color: #fff;
+  text-shadow: 0 2px 8px #0002;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: 18px;
+}
+.clinical-table .q-table__container {
+  border-radius: 14px;
+  overflow: hidden;
+  border: none !important;
+}
+.clinical-table .q-table__thead th {
+  background: #e3d7fa;
+  color: #6a4fb3;
+  font-weight: 600;
+  font-size: 1.05em;
+  border-bottom: 1px solid #ede7f6;
+  padding: 12px 8px;
+}
+.clinical-table .q-table__tbody td {
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid #f6f7fa;
+  padding: 10px 8px;
+  font-size: 0.98em;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+.clinical-table .q-table__tbody tr:nth-child(even) td {
+  background: #f8fafb;
+}
+.clinical-table .q-table__tbody tr:hover td {
+  background: #e3f2fd !important;
+}
+.clinical-table .q-table__bottom,
+.clinical-table .q-table__top {
+  border-radius: 0 0 14px 14px;
+  border: none !important;
+}
+.clinical-table .q-table__middle,
+.clinical-table .q-table__bottom,
+.clinical-table .q-table__top {
+  background: transparent;
+  border: none !important;
+}
+.clinical-table .q-table__separator,
+.clinical-table .q-table__container,
+.clinical-table .q-table__grid {
+  border: none !important;
+}
+.q-card-section {
+  border-radius: 8px;
+}
+.q-mb-md {
+  margin-bottom: 18px !important;
+}
+.q-pa-md {
+  padding: 18px !important;
+}
+.rounded-borders {
+  border-radius: 12px !important;
+}
+.shadow-1 {
+  box-shadow: 0 2px 8px 0 rgba(0, 0, 0, 0.07);
+}
+.shadow-2 {
+  box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.1);
+}
+.full-width {
+  width: 100%;
+}
+.text-primary {
+  color: var(--color-primary) !important;
+}
+.bg-primary {
+  background: var(--color-primary) !important;
+}
+.bg-secondary {
+  background: var(--color-secondary) !important;
+}
+.q-btn[color='primary'] {
+  background: var(--color-primary) !important;
+  color: #fff !important;
+  border-color: var(--color-primary) !important;
+}
+.q-btn[color='secondary'] {
+  background: var(--color-secondary) !important;
+  color: #fff !important;
+  border-color: var(--color-secondary) !important;
+}
+.q-btn[color='primary'][outline],
+.q-btn[color='secondary'][outline] {
+  background: transparent !important;
+  color: var(--color-primary) !important;
+  border: 1.5px solid var(--color-primary) !important;
+}
+.q-btn[color='secondary'][outline] {
+  color: var(--color-secondary) !important;
+  border-color: var(--color-secondary) !important;
+}
+.form-btn-actions {
+  margin-top: 12px;
+  gap: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+.form-btn {
+  min-width: 110px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px 0 rgba(124, 58, 237, 0.10);
+  padding: 14px 0;
+  letter-spacing: 0.5px;
+  margin-top: 18px;
+  margin-bottom: 0;
+  background: #4b2997 !important; /* morado oscuro para contraste */
+  color: #fff !important;
+  border: 2px solid #4b2997;
+  transition: box-shadow 0.2s, background 0.2s, border 0.2s;
+  display: block;
+}
+.form-btn.q-btn--secondary,
+.form-btn[color='secondary'],
+.form-btn[data-color='secondary'] {
+  background: #005a8d !important; /* azul MUY oscuro para máximo contraste */
+  color: #fff !important;
+  border: 2px solid #005a8d !important;
+  font-weight: 700 !important;
+  text-shadow: 0 1px 4px #0008, 0 0px 1px #0006 !important;
+}
+.form-btn.q-btn,
+.form-btn .q-btn__content,
+.form-btn .q-btn__label {
+  background: #005a8d !important;
+  color: #fff !important;
+  border: 2px solid #005a8d !important;
+  font-weight: 700 !important;
+  text-shadow: 0 1px 4px #0008, 0 0px 1px #0006 !important;
+}
+.form-btn:active {
+  box-shadow: 0 4px 16px 0 rgba(124, 58, 237, 0.18);
+}
+.q-input__label, .q-field__label, .q-select__label {
+  color: #222 !important;
+  font-weight: 600;
+  font-size: 1.01rem;
+  letter-spacing: 0.1px;
+}
+.q-field--filled .q-field__control, .q-field--filled .q-field__native, .q-field--filled .q-field__marginal, .q-field--filled .q-field__append, .q-field--filled .q-field__prepend, .q-field__label, .q-field__control, .q-field__native, .q-field__marginal, .q-field__append, .q-field__prepend {
+  background: #fff !important;
+  color: #222 !important;
+}
+.q-field__control, .q-field__native, .q-select__dropdown-icon {
+  color: #222 !important;
+}
+.q-field__bottom, .q-field__messages, .q-field__counter {
+  color: #222 !important;
+}
+.q-toggle__label {
+  color: #222 !important;
+  font-weight: 600;
+}
+.q-field__label,
+.q-field__native,
+.q-field__control,
+.q-field__marginal,
+.q-field__append,
+.q-field__prepend,
+.q-select__label,
+.q-select__dropdown-icon,
+.q-field__bottom,
+.q-field__messages,
+.q-field__counter,
+.q-toggle__label {
+  color: #222 !important;
+  background: transparent !important;
+}
+.q-field__inner,
+.q-field__control,
+.q-field__native {
+  background: #fff !important;
+  color: #222 !important;
+}
